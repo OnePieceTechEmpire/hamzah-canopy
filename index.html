@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Pembekal Kanopi dan Marquee Tent Utama Malaysia - HAMZAH CANOPY</title>
+      <style>
+                * {
+                              margin: 0;
+                              padding: 0;
+                              box-sizing: border-box;
+                }
+
+                body {
+                              font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                              line-height: 1.6;
+                              color: #333;
+                              background-color: #f4f4f4;
+                }
+
+                /* Header Navigation */
+                header {
+                              background: white;
+                              padding: 1rem 0;
+                              box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+                              position: sticky;
+                              top: 0;
+                              z-index: 100;
+                }
+
+                .header-container {
+                              max-width: 1400px;
+                              margin: 0 auto;
+                              padding: 0 20px;
+                              display: flex;
+                              justify-content: space-between;
+                              align-items: center;
+                }
+
+                .logo {
+                              font-size: 28px;
+                              font-weight: bold;
+                              color: #c41e3a;
+                              display: flex;
+                              flex-direction: column;
+                              align-items: center;
+                              text-decoration: none;
+                }
+
+                .logo-text {
+                              color: #c41e3a;
+                              font-size: 14px;
+                              margin-top: 2px;
+                }
+
+                nav ul {
+                              list-style: none;
+                              display: flex;
+                              gap: 2rem;
+                              align-items: center;
+                }
+
+                nav a {
+                              text-decoration: none;
+                              color: #666;
+                              font-size: 14px;
+                              transition: color 0.3s;
+                              border-bottom: 2px solid transparent;
+                }
+
+                nav a:hover {
+                              color: #c41e3a;
+                              border-bottom-color: #c41e3a;
+                }
+
+                nav a.active {
+                              color: #c41e3a;
+                              border-bottom-color: #c41e3a;
+                }
+
+                .quote-btn {
+                              border: 2px solid #c41e3a;
+                              color: #c41e3a;
+                              padding: 8px 20px;
+                              border-radius: 25px;
+                              text-decoration: none;
+                              transition: all 0.3s;
+                              cursor: pointer;
+                              background: transparent;
+                              font-size: 14px;
+                }
+
+                .quote-btn:hover {
+                              background: #c41e3a;
+                              color: white;
+                }
+
+                /* Hero Section */
+                .hero {
+                              background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), #5a7a8f;
+                              background-size: cover;
+                              background-position: center;
+                              height: 500px;
+                              display: flex;
+                              align-items: center;
+                              justify-content: center;
+                              text-align: center;
+                              color: white;
+                }
+
+                .hero-content h1 {
+                              font-size: 48px;
+                              margin-bottom: 20px;
+                              font-weight: bold;
+                              text-transform: uppercase;
+                              letter-spacing: 2px;
+                }
+
+                .hero-content p {
+                              font-size: 20px;
+                              margin-bottom: 30px;
+                }
+
+                /* Contact Section */
+                .contact-section {
+                              background: white;
+                              padding: 60px 20px;
+                              max-width: 1400px;
+                              margin: 0 auto;
+                }
+
+                .contact-grid {
+                              display: grid;
+                              grid-template-columns: 1fr 1fr;
+                              gap: 40px;
+                              align-items: center;
+                }
+
+                .contact-info h2 {
+                              font-size: 32px;
+                              margin-bottom: 30px;
+                              color: #333;
+                }
+
+                .contact-item {
+                              display: flex;
+                              align-items: center;
+                              margin-bottom: 25px;
+                              font-size: 16px;
+                }
+
+                .contact-icon {
+                              font-size: 28px;
+                              color: #c41e3a;
+                              margin-right: 20px;
+                              width: 40px;
+                }
+
+                .contact-item a {
+                              color: #c41e3a;
+                              text-decoration: none;
+                              font-weight: bold;
+                }
+
+                .contact-item a:hover {
+                              text-decoration: underline;
+                }
+
+                /* Video Section */
+                .video-container {
+                              width: 100%;
+                              aspect-ratio: 16 / 9;
+                              background: #000;
+                              border-radius: 8px;
+                              overflow: hidden;
+                              display: flex;
+                              align-items: center;
+                              justify-content: center;
+                }
+
+                .video-placeholder {
+                              width: 100%;
+                              height: 100%;
+                              background: #1a1a1a;
+                              display: flex;
+                              align-items: center;
+                              justify-content: center;
+                              color: white;
+                              font-size: 18px;
+                              text-align: center;
+                              padding: 20px;
+                }
+
+                /* About Section */
+                .about-section {
+                              background: #f9f9f9;
+                              padding: 60px 20px;
+                              max-width: 1400px;
+                              margin: 0 auto;
+                }
+
+                .about-section h2 {
+                              text-align: center;
+                              font-size: 32px;
+                              margin-bottom: 40px;
+                              color: #333;
+                }
+
+                .about-text {
+                              font-size: 16px;
+                              line-height: 1.8;
+                              color: #555;
+                              max-width: 900px;
+                              margin: 0 auto 40px;
+                              text-align: justify;
+                }
+
+                /* Product Categories */
+                .categories-section {
+                              background: white;
+                              padding: 60px 20px;
+                              max-width: 1400px;
+                              margin: 0 auto;
+                }
+
+                .categories-section h2 {
+                              text-align: center;
+                              font-size: 32px;
+                              margin-bottom: 50px;
+                              color: #999;
+                              text-transform: uppercase;
+                              letter-spacing: 2px;
+                }
+
+                .categories-grid {
+                              display: grid;
+                              grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                              gap: 30px;
+                }
+
+                .category-card {
+                              text-align: center;
+                              transition: transform 0.3s;
+                              cursor: pointer;
+                }
+
+                .category-card:hover {
+                              transform: translateY(-5px);
+                }
+
+                .category-image {
+                              width: 100%;
+                              height: 250px;
+                              background: #e8e8e8;
+                              border-radius: 8px;
+                              margin-bottom: 15px;
+                              display: flex;
+                              align-items: center;
+                              justify-content: center;
+                              color: #999;
+                              font-size: 60px;
+                }
+
+                .category-card h3 {
+                              font-size: 18px;
+                              color: #333;
+                              margin-bottom: 10px;
+                }
+
+                .category-card p {
+                              color: #999;
+                              font-size: 14px;
+                }
+
+                /* Features Section */
+                .features-section {
+                              background: #f0f0f0;
+                              padding: 60px 20px;
+                              max-width: 1400px;
+                              margin: 0 auto;
+                }
+
+                .features-grid {
+                              display: grid;
+                              grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                              gap: 30px;
+                }
+
+                .feature-box {
+                              background: white;
+                              padding: 30px;
+                              border-radius: 8px;
+                              box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+                }
+
+                .feature-box h3 {
+                              color: #c41e3a;
+                              font-size: 20px;
+                              margin-bottom: 15px;
+                }
+
+                .feature-box p {
+                              color: #666;
+                              font-size: 14px;
+                              line-height: 1.6;
+                }
+
+                /* Footer */
+                footer {
+                              background: #222;
+                              color: #ddd;
+                              padding: 50px 20px 20px;
+                              text-align: center;
+                              margin-top: 60px;
+                }
+
+                .footer-content {
+                              max-width: 1400px;
+                              margin: 0 auto;
+                              display: grid;
+                              grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                              gap: 30px;
+                              margin-bottom: 30px;
+                              text-align: left;
+                }
+
+                .footer-section h4 {
+                              color: #c41e3a;
+                              margin-bottom: 15px;
+                }
+
+                .footer-section ul {
+                              list-style: none;
+                }
+
+                .footer-section ul li {
+                              margin-bottom: 8px;
+                }
+
+                .footer-section ul li a {
+                              color: #ddd;
+                              text-decoration: none;
+                              transition: color 0.3s;
+                }
+
+                .footer-section ul li a:hover {
+                              color: #c41e3a;
+                }
+
+                .footer-bottom {
+                              border-top: 1px solid #444;
+                              padding-top: 20px;
+                              font-size: 14px;
+                              color: #999;
+                }
+
+                /* Responsive Design */
+                @media (max-width: 768px) {
+                              nav ul {
+                                                gap: 0.5rem;
+                                                font-size: 12px;
+                              }
+
+                              .hero-content h1 {
+                                                font-size: 28px;
+                              }
+
+                              .contact-grid {
+                                                grid-template-columns: 1fr;
+                              }
+
+                              .categories-grid {
+                                                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                              }
+
+                              .header-container {
+                                                flex-wrap: wrap;
+                              }
+
+                              nav {
+                                                width: 100%;
+                                                margin-top: 10px;
+                                                order: 3;
+                                                flex-basis: 100%;
+                              }
+
+                              nav ul {
+                                                width: 100%;
+                                                flex-wrap: wrap;
+                                                justify-content: center;
+                              }
+                }
+
+                /* Utility Classes */
+                .container {
+                              max-width: 1400px;
+                              margin: 0 auto;
+                              padding: 0 20px;
+                }
+
+                .section-title {
+                              text-align: center;
+                              font-size: 36px;
+                              margin-bottom: 40px;
+                              color: #333;
+                }
+
+                .btn {
+                              display: inline-block;
+                              padding: 12px 30px;
+                              background: #c41e3a;
+                              color: white;
+                              text-decoration: none;
+                              border-radius: 5px;
+                              transition: background 0.3s;
+                              border: none;
+                              cursor: pointer;
+                              font-size: 14px;
+                }
+
+                .btn:hover {
+                              background: #a01729;
+                }
+
+                .separator {
+                              height: 2px;
+                              background: #c41e3a;
+                              width: 60px;
+                              margin: 0 auto 30px;
+                }
+
+                .benefits-grid {
+                              display: grid;
+                              grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                              gap: 25px;
+                }
+
+                .benefit-box {
+                              background: #fff;
+                              padding: 30px;
+                              border-radius: 8px;
+                }
+
+                .benefit-box h4 {
+                              color: #333;
+                              margin-bottom: 10px;
+                }
+
+                .benefit-box p {
+                              color: #666;
+                              font-size: 14px;
+                }
+            </style>
+  </head>
+  <body>
+        <!-- Header Navigation -->
+        <header>
+                  <div class="header-container">
+                                <a href="#" class="logo">
+                                                  HAMZAH<br><span class="logo-text">CANOPY</span>span>
+                                </a>a>
+                                <nav>
+                                                  <ul>
+                                                                        <li><a href="#utama" class="active">Utama</a>a></li>
+                                                                      <li><a href="#info">Info</a>a></li>
+                                                                      <li><a href="#produk">Produk</a>a></li>
+                                                                      <li><a href="#pakej">Pakej</a>a></li>
+                                                                      <li><a href="#promosi">PROMOSI</a>a></li>
+                                                                      <li><a href="#video">Video</a>a></li>
+                                                                      <li><a href="#blog">Blog</a>a></li>
+                                                                      <li><a href="#contact">Hubungi Kami</a>a></li>
+                                                                      <button class="quote-btn" onclick="alert('Hubungi kami untuk dapatkan quotation. Hubungi: 0173160970')">My Quote</button>button>
+                                                  </ul>
+                                </nav>
+                  </div>div>
+        </header>
+  
+      <!-- Hero Section -->
+      <section class="hero" id="utama">
+              <div class="hero-content">
+                          <h1>PEMBEKAL KANOPI DAN MARQUEE TENT UTAMA MALAYSIA</h1>
+                          <p>PUSAT KANOPI ANDA. SEGALANYA ADA DI SINI</p>
+              </div>div>
+      </section>section>
+  
+      <!-- Contact Section -->
+      <section class="contact-section" id="contact">
+              <div class="contact-grid">
+                          <div class="contact-info">
+                                          <h2>Perlukan Kanopi & Marquee Tent?</h2>
+                                          <p style="color: #999; margin-bottom: 20px; font-size: 16px;">Hubungi kami (Call / Whatsapp)</p>
+                                          
+                                          <div class="contact-item">
+                                                              <span class="contact-icon">📞</span>span>
+                                                              <a href="tel:0173160970">0173160970</a>a>
+                                          </div>div>
+                                          <div class="contact-item">
+                                                              <span class="contact-icon">📞</span>span>
+                                                              <a href="tel:0173577850">017357 7850</a>a>
+                                          </div>div>
+                                          <div class="contact-item">
+                                                              <span class="contact-icon">📞</span>span>
+                                                              <a href="tel:01123692001">0112369 2001</a>a><br>
+                                                              <span style="margin-left: 60px; color: #999;">(English/BM)</span>span>
+                                          </div>div>
+                          </div>div>
+              
+                          <div class="video-container" id="video">
+                                          <div class="video-placeholder">
+                                                              🎬 Embed Video YouTube di sini<br>
+                                                              Atau tambahkan gambar promosi
+                                          </div>div>
+                          </div>div>
+              </div>div>
+      </section>section>
+  
+      <!-- About Section -->
+      <section class="about-section" id="info">
+              <div class="container">
+                          <h2>Tentang HAMZAH CANOPY</h2>
+                          <div class="separator"></div>div>
+              
+                          <div class="about-text">
+                                          <strong>HAMZAH CANOPY adalah Pembekal Kanopi dan Marquee Tent Utama Malaysia.</strong> Kami menyediakan semua peralatan lengkap seperti meja, kerusi, alas meja, sarung kerusi, skirting, underlayer, scallop, lampu, kipas, penghawa dingin, pentas dan sebagainya untuk majlis keramaian seperti Perkahwinan, Ceramah, Jamuan dan Pelbagai kegunaan di mana pun anda berada.
+                          </div>div>
+              
+                          <div class="about-text">
+                                          Kami juga membekalkan alat ganti kanopi seperti kanvas dan lain-lain. Pembekalan disediakan ke seluruh Malaysia. Kami juga mengeksport ke Singapura, Brunei, Indonesia dan Australia.
+                          </div>div>
+              
+                          <div style="background: #fff; padding: 30px; border-radius: 8px; margin-top: 40px;">
+                                          <h3 style="color: #c41e3a; margin-bottom: 20px;">Kenapa HAMZAH CANOPY menjadi pilihan rakyat Malaysia?</h3>
+                                          
+                                          <div class="benefits-grid">
+                                                              <div class="benefit-box">
+                                                                                      <h4>✓ Kami Bekerja Untuk Anda</h4>
+                                                                                      <p>Kami bertekad untuk memberi anda perkhidmatan pelanggan yang amat luar biasa – kami akan bersama anda sebelum, semasa, dan selepas penjualan.</p>
+                                                              </div>div>
+                                          
+                                                              <div class="benefit-box">
+                                                                                      <h4>✓ Pelbagai Pilihan Untuk Anda</h4>
+                                                                                      <p>Tiada kedai kanopi lain di Malaysia yang dapat memberi anda pelbagai pilihan yang terbaik dan berkualiti tinggi.</p>
+                                                              </div>div>
+                                          
+                                                              <div class="benefit-box">
+                                                                                      <h4>✓ Kualiti, Pemilihan, dan Nilai Terbaik</h4>
+                                                                                      <p>Kami menawarkan kanopi yang terbaik dengan harga yang sangat kompetitif dan terjangkau untuk semua kalangan.</p>
+                                                              </div>div>
+                                          
+                                                              <div class="benefit-box">
+                                                                                      <h4>✓ Pakar Perunding Terlatih</h4>
+                                                                                      <p>Pakar perunding kami mempunyai segala alat, latihan, dan pengalaman untuk membantu anda memilih kanopi yang terbaik.</p>
+                                                              </div>div>
+                                          
+                                                              <div class="benefit-box">
+                                                                                      <h4>✓ Pembelian Tanpa Stress</h4>
+                                                                                      <p>Pada kami, proses membeli-belah haruslah seronok! Pasukan kami siap membantu tanpa tekanan untuk membuat keputusan.</p>
+                                                              </div>div>
+                                          
+                                                              <div class="benefit-box">
+                                                                                      <h4>✓ Penghantaran Cepat</h4>
+                                                                                      <p>Kami menjamin penghantaran tepat pada masanya ke seluruh Malaysia dengan sistem logistik yang terpercaya dan profesional.</p>
+                                                              </div>div>
+                                          </div>div>
+                          </div>div>
+              </div>div>
+      </section>section>
+  
+      <!-- Products Section -->
+      <section class="categories-section" id="produk">
+              <div class="container">
+                          <h2>KATEGORI PRODUK</h2>
+              
+                          <div class="categories-grid">
+                                          <div class="category-card">
+                                                              <div class="category-image">🪑</div>div>
+                                                              <h3>Kerusi</h3>
+                                                              <p>Pelbagai jenis kerusi banquet, plastik, dan chiavari berkualiti</p>
+                                          </div>div>
+                          
+                                          <div class="category-card">
+                                                              <div class="category-image">⚡</div>div>
+                                                              <h3>Peralatan Elektrik</h3>
+                                                              <p>Sistem pendingin udara dan penyejuk mudah alih berkualiti</p>
+                                          </div>div>
+                          
+                                          <div class="category-card">
+                                                              <div class="category-image">📋</div>div>
+                                                              <h3>Meja</h3>
+                                                              <p>Meja banquet bulat, petak, dan meja plastik terbaik</p>
+                                          </div>div>
+                          
+                                          <div class="category-card">
+                                                              <div class="category-image">🎀</div>div>
+                                                              <h3>Aksesori</h3>
+                                                              <p>Alas meja, sarung kerusi, riben dan aksesoris lengkap</p>
+                                          </div>div>
+                          
+                                          <div class="category-card">
+                                                              <div class="category-image">⛺</div>div>
+                                                              <h3>Khemah & Kabin</h3>
+                                                              <p>Kanopi Piramid, Arabian, A-Shape, Halfmoon premium</p>
+                                          </div>div>
+                          
+                                          <div class="category-card">
+                                                              <div class="category-image">📦</div>div>
+                                                              <h3>Pakej</h3>
+                                                              <p>Pakej lengkap kanopi dan perabot untuk majlis anda</p>
+                                          </div>div>
+                          </div>div>
+              </div>div>
+      </section>section>
+  
+      <!-- Features Section -->
+      <section class="features-section">
+              <div class="container">
+                          <h2 style="text-align: center; margin-bottom: 50px; font-size: 32px;">Jenis-Jenis Kanopi Kami</h2>
+              
+                          <div class="features-grid">
+                                          <div class="feature-box">
+                                                              <h3>Kanopi Arabian</h3>
+                                                              <p>Kami menghasilkan kualiti jenis Arabian yang berkualiti tinggi dengan besi bergalvani tahan karat dan kanvas anti-UV untuk daya tahan maksimal dan tampilannya yang elegan.</p>
+                                          </div>div>
+                          
+                                          <div class="feature-box">
+                                                              <h3>Kanopi Piramid</h3>
+                                                              <p>Besi Tahan Karat dan Kanvas Anti-UV dengan desain yang elegan dan klasik, cocok untuk berbagai acara dan majlis dengan struktur yang kokoh.</p>
+                                          </div>div>
+                          
+                                          <div class="feature-box">
+                                                              <h3>Kanopi A-Shape</h3>
+                                                              <p>Bentuk yang selamat dan kukuh dengan struktur yang stabil dan kokoh untuk menopang beban maksimal dengan keselamatan terjamin.</p>
+                                          </div>div>
+                          
+                                          <div class="feature-box">
+                                                              <h3>Kanopi Halfmoon</h3>
+                                                              <p>Bentuknya yang unik dan menarik menjadi perhatian ramai tamu dengan desain yang elegan, memukau, dan profesional untuk majlis istimewa.</p>
+                                          </div>div>
+                          
+                                          <div class="feature-box">
+                                                              <h3>Marquee Tent</h3>
+                                                              <p>Khemah bersaiz besar dengan rangka Aluminium dan Kanvas tebat haba yang tahan lama, berkualiti tinggi, dan dapat menahan cuaca ekstrem.</p>
+                                          </div>div>
+                          
+                                          <div class="feature-box">
+                                                              <h3>Perabot & Aksesori</h3>
+                                                              <p>Meja, Kerusi, Alas meja, sarung kerusi, skirting, kipas, pentas dan lain-lain kelengkapan berkualiti premium untuk melengkapi majlis anda.</p>
+                                          </div>div>
+                          </div>div>
+              </div>div>
+      </section>section>
+  
+      <!-- Pakej Section -->
+      <section class="about-section" id="pakej">
+              <div class="container">
+                          <h2>PAKEJ KANOPI DAN MARQUEE TENT</h2>
+                          <div class="separator"></div>div>
+              
+                          <p style="text-align: center; color: #666; margin-bottom: 40px;">Kami menyediakan berbagai pakej lengkap kanopi dan perabot untuk semua jenis majlis anda dengan harga yang sangat kompetitif.</p>
+              
+                          <div class="benefits-grid">
+                                          <div class="benefit-box" style="border: 2px solid #c41e3a;">
+                                                              <h4>PAKEJ SET 4 KANOPI PIRAMID ASAS</h4>
+                                                              <p>Besi Bercat (silver) + meja & kerusi lengkap untuk acara skala kecil hingga menengah</p>
+                                                              <p style="color: #c41e3a; font-weight: bold; margin-top: 10px;">Hubungi kami untuk harga</p>
+                                          </div>div>
+                          
+                                          <div class="benefit-box" style="border: 2px solid #c41e3a;">
+                                                              <h4>PAKEJ SET 4 KANOPI PIRAMID LENGKAP</h4>
+                                                              <p>Besi Bergalvani (tahan karat) + aksesori lengkap untuk acara berkualitas tinggi</p>
+                                                              <p style="color: #c41e3a; font-weight: bold; margin-top: 10px;">Hubungi kami untuk harga</p>
+                                          </div>div>
+                          
+                                          <div class="benefit-box" style="border: 2px solid #c41e3a;">
+                                                              <h4>PAKEJ SET 8 KANOPI ARABIAN LENGKAP</h4>
+                                                              <p>Besi Bergalvani (tahan karat) + aksesori lengkap untuk acara besar dan megah</p>
+                                                              <p style="color: #c41e3a; font-weight: bold; margin-top: 10px;">Hubungi kami untuk harga</p>
+                                          </div>div>
+                          
+                                          <div class="benefit-box" style="border: 2px solid #c41e3a;">
+                                                              <h4>PAKEJ LENGKAP MARQUEE TENT</h4>
+                                                              <p>Marquee Tent bersaiz besar + semua perabot dan aksesori untuk acara paling eksklusif</p>
+                                                              <p style="color: #c41e3a; font-weight: bold; margin-top: 10px;">Hubungi kami untuk harga</p>
+                                          </div>div>
+                          
+                                          <div class="benefit-box" style="border: 2px solid #c41e3a;">
+                                                              <h4>PAKEJ PERABOT DEWAN BANQUET</h4>
+                                                              <p>Meja banquet, alas meja, kerusi, sarung kerusi dan semua aksesori lengkap</p>
+                                                              <p style="color: #c41e3a; font-weight: bold; margin-top: 10px;">Hubungi kami untuk harga</p>
+                                          </div>div>
+                          
+                                          <div class="benefit-box" style="border: 2px solid #c41e3a;">
+                                                              <h4>PAKEJ CUSTOM SESUAI KEBUTUHAN</h4>
+                                                              <p>Kami dapat menyesuaikan pakej sesuai kebutuhan, budget, dan jenis acara anda</p>
+                                                              <p style="color: #c41e3a; font-weight: bold; margin-top: 10px;">Hubungi kami untuk harga</p>
+                                          </div>div>
+                          </div>div>
+              </div>div>
+      </section>section>
+  
+      <!-- Footer -->
+      <footer>
+                <div class="footer-content">
+                              <div class="footer-section">
+                                                <h4>TENTANG KAMI</h4>
+                                                <ul>
+                                                                      <li><a href="#info">Tentang HAMZAH CANOPY</a>a></li>
+                                                                    <li><a href="#produk">Produk Kami</a>a></li>
+                                                                    <li><a href="#pakej">Pakej Kanopi</a>a></li>
+                                                                    <li><a href="#contact">Hubungi Kami</a>a></li>
+                                                </ul>
+                              </div>div>
+                
+                            <div class="footer-section">
+                                            <h4>LAYANAN PELANGGAN</h4>
+                                            <ul>
+                                                                <li><a href="#">Panduan Pengiriman</a>a></li>
+                                                                <li><a href="#">Kebijakan Pengembalian</a>a></li>
+                                                                <li><a href="#">FAQ</a>a></li>
+                                                                <li><a href="#">Syarat & Ketentuan</a>a></li>
+                                            </ul>
+                            </div>div>
+                
+                            <div class="footer-section">
+                                            <h4>HUBUNGI KAMI</h4>
+                                            <ul>
+                                                                <li>📞 <a href="tel:0173160970">0173160970</a>a></li>
+                                                                <li>📞 <a href="tel:0173577850">017357 7850</a>a></li>
+                                                                <li>📞 <a href="tel:01123692001">0112369 2001</a>a></li>
+                                                                <li>📧 <a href="mailto:info@hamzahcanopy.com">info@hamzahcanopy.com</a>a></li>
+                                            </ul>
+                            </div>div>
+                
+                            <div class="footer-section">
+                                            <h4>JAM OPERASIONAL</h4>
+                                            <ul>
+                                                                <li>Isnin - Jumaat: 09:00 - 18:00</li>
+                                                                <li>Sabtu: 10:00 - 16:00</li>
+                                                                <li>Ahad: TUTUP</li>
+                                                                <li>Hari Cuti Umum: TUTUP</li>
+                                            </ul>
+                            </div>div>
+                </div>div>
+      
+              <div class="footer-bottom">
+                          <p>&copy; 2024 HAMZAH CANOPY. Semua hak terpelihara. | Pembekal Kanopi dan Marquee Tent Utama Malaysia</p>
+              </div>div>
+      </footer>
+  </body>
+</html>html></p></li></li>
+      </footer></strong></p></h1></li></li>
+                                                  </ul>
+                                </nav>
+        </header>
+  </body>
+      </style></title>
+  </head>
